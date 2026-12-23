@@ -1,0 +1,46 @@
+[
+  {
+    "number": 101,
+    "title": "Draft: refactor auth middleware",
+    "author": "dev1",
+    "is_draft": true,
+    "merged": false,
+    "days_waiting": 3,
+    "changed_files": 6,
+    "has_tests": false,
+    "has_docs": false
+  },
+  {
+    "number": 102,
+    "title": "Fix null pointer in CSV parser",
+    "author": "dev2",
+    "is_draft": false,
+    "merged": false,
+    "days_waiting": 11,
+    "changed_files": 2,
+    "has_tests": true,
+    "has_docs": false
+  },
+  {
+    "number": 103,
+    "title": "Add onboarding setup docs",
+    "author": "dev3",
+    "is_draft": false,
+    "merged": false,
+    "days_waiting": 1,
+    "changed_files": 1,
+    "has_tests": false,
+    "has_docs": true
+  },
+  {
+    "number": 104,
+    "title": "Support JSON export flag",
+    "author": "dev4",
+    "is_draft": false,
+    "merged": true,
+    "days_waiting": 0,
+    "changed_files": 4,
+    "has_tests": true,
+    "has_docs": true
+  }
+]
